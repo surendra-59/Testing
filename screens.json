@@ -1,0 +1,50 @@
+[
+  {
+    "name": "projects/5556972162023301105/screens/9a27edaefc5041cd80d03f144c6ce2c1",
+    "title": "Registration Page",
+    "url": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzM5YWIzNjJkN2FmNDQ1YmRiOGY1NmRhZTk1MTY1ZTM1EgsSBxDUmcrdkRMYAZIBIwoKcHJvamVjdF9pZBIVQhM1NTU2OTcyMTYyMDIzMzAxMTA1&filename=&opi=89354086",
+    "componentName": "RegistrationPage"
+  },
+  {
+    "name": "projects/5556972162023301105/screens/5abddea3b8fb42d299597d11073dc885",
+    "title": "User KYC Verification",
+    "url": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzZmMzQwOTVkYTBkZTQyNzliNjUxM2I2MDU4YTZhYWYxEgsSBxDUmcrdkRMYAZIBIwoKcHJvamVjdF9pZBIVQhM1NTU2OTcyMTYyMDIzMzAxMTA1&filename=&opi=89354086",
+    "componentName": "UserKYCVerification"
+  },
+  {
+    "name": "projects/5556972162023301105/screens/d594f1dd40c54a47bc452b2a9e3cbbbd",
+    "title": "Login Page",
+    "url": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2QzZjcwNzBiMzY0ZTQwYTViMjkxYzVhMTQwMzZiNjIxEgsSBxDUmcrdkRMYAZIBIwoKcHJvamVjdF9pZBIVQhM1NTU2OTcyMTYyMDIzMzAxMTA1&filename=&opi=89354086",
+    "componentName": "LoginPage"
+  },
+  {
+    "name": "projects/5556972162023301105/screens/468ebcd4f86540beb2130a1fed2359a2",
+    "title": "Banker Main Dashboard",
+    "url": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2QxMWRmMmNjN2UyMDQ0ZDliOWQ1NjEwMmJhNjIyZTFkEgsSBxDUmcrdkRMYAZIBIwoKcHJvamVjdF9pZBIVQhM1NTU2OTcyMTYyMDIzMzAxMTA1&filename=&opi=89354086",
+    "componentName": "BankerMainDashboard"
+  },
+  {
+    "name": "projects/5556972162023301105/screens/352d96aa7480440db49691f1fa47ca76",
+    "title": "User Loan Prediction & Analysis",
+    "url": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2EyMjg5ZWQ2ZDc0ZDRlZDY5ZmQ1ZDBlM2IwMTVmMDcyEgsSBxDUmcrdkRMYAZIBIwoKcHJvamVjdF9pZBIVQhM1NTU2OTcyMTYyMDIzMzAxMTA1&filename=&opi=89354086",
+    "componentName": "UserLoanPrediction"
+  },
+  {
+    "name": "projects/5556972162023301105/screens/3e9e3de8d63647c8b6845f4b00838340",
+    "title": "Banker Application Review List",
+    "url": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2VkYmJiZWI1NmJjZTRlOWFiNDNlZTJlOGIxYmUyMGExEgsSBxDUmcrdkRMYAZIBIwoKcHJvamVjdF9pZBIVQhM1NTU2OTcyMTYyMDIzMzAxMTA1&filename=&opi=89354086",
+    "componentName": "BankerApplicationReview"
+  },
+  {
+    "name": "projects/5556972162023301105/screens/526fef80e2034991a86917e5881fb1a7",
+    "title": "User Loan Application Form",
+    "url": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzAyZmIxZmNiM2ZiZTQ5MGRiN2U0YzkxZGQ2MDYxNzYxEgsSBxDUmcrdkRMYAZIBIwoKcHJvamVjdF9pZBIVQhM1NTU2OTcyMTYyMDIzMzAxMTA1&filename=&opi=89354086",
+    "componentName": "UserLoanApplication"
+  },
+  {
+    "name": "projects/5556972162023301105/screens/5cd1d7c24fd44a2b9303b5e1b9b1b64e",
+    "title": "Banker Full Analysis Report",
+    "url": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2M2OTBmMjc0YzMwNjQ4NjJhYmFkOTRhNTIzMTMyOGQ4EgsSBxDUmcrdkRMYAZIBIwoKcHJvamVjdF9pZBIVQhM1NTU2OTcyMTYyMDIzMzAxMTA1&filename=&opi=89354086",
+    "componentName": "BankerAnalysisReport"
+  }
+]
